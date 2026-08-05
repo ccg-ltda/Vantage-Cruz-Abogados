@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Archivo fuente monolítico conservado solo como referencia local
+Página Web - Vantage Cruz Abogados.html
